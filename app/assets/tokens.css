@@ -1,0 +1,16 @@
+/* Identidade do LLM Security Lab. Usada pela jornada e pelo laboratório. */
+@font-face{font-family:"Space Grotesk";font-weight:300 700;font-display:swap;src:url(/assets/fonts/space-grotesk.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:100 800;font-display:swap;src:url(/assets/fonts/jetbrains-mono.woff2) format("woff2")}
+:root{
+  color-scheme:dark;
+  --bg:#100D16; --surface:#1B1422; --raised:#291B30; --edge:#493747;
+  --brand:#D93691; --hot:#F05BAE; --lilac:#A855D8;
+  --text:#F2EAF5; --dim:#A99BAF;
+  --paper:#F1EAEB; --paper-ink:#241B22;
+  --display:"Space Grotesk",system-ui,sans-serif; --body:Inter,system-ui,sans-serif; --code:"JetBrains Mono",ui-monospace,Consolas,monospace;
+}
+
+/* crédito de autoria, igual na jornada e no laboratório */
+.credit{display:flex;flex-wrap:wrap;gap:6px 28px;padding:22px var(--pad,24px);font:14px/1.5 var(--body);color:var(--dim)}
+.credit a{color:var(--text);text-underline-offset:4px;text-decoration-color:var(--brand)}.credit a:focus-visible{outline:2px solid var(--hot);outline-offset:3px}

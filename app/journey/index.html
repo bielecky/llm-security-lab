@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LLM Security Lab: Inside the Threat</title>
+<meta name="description" content="Uma jornada interativa por um incidente de segurança em uma aplicação com inteligência artificial.">
+<meta name="author" content="Talita Bielecky">
+<meta name="theme-color" content="#100D16">
+<link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/scene/back.webp" as="image">
+<link rel="stylesheet" href="/assets/tokens.css">
+<link rel="stylesheet" href="/journey/journey.css">
+<link rel="stylesheet" href="/journey/chapters.css">
+</head>
+<body>
+<a class="skip" href="#content">Pular para o conteúdo</a>
+
+<header class="top">
+  <a class="brand" href="#1">LLM SECURITY LAB <span>/ RESEARCH ENVIRONMENT</span></a>
+  <a class="by" href="#8">por Talita Bielecky</a>
+  <nav class="modes" aria-label="Modo de acesso">
+    <a href="#1" aria-current="page">Experiência</a><a href="/lab">Laboratório</a>
+  </nav>
+</header>
+
+<nav class="rail" id="rail" aria-label="Capítulos da jornada">
+  <button id="rail-open" type="button" aria-expanded="false" aria-controls="map"><span class="bars" aria-hidden="true"></span><span class="lbl">Capítulos</span></button>
+  <ol id="ticks"></ol>
+</nav>
+<aside class="map" id="map" aria-label="Mapa da jornada" hidden></aside>
+
+<main id="content" tabindex="-1">
+  <section class="entry" id="ch1" aria-labelledby="t1">
+    <div class="layer back" data-depth=".72"><img class="px" data-px="-7" src="/assets/scene/back.webp" alt=""></div>
+    <h1 id="t1" aria-label="Intelligence has a surface of attack.">
+      <span aria-hidden="true"><i>Intelligence</i></span><span aria-hidden="true"><i>has a surface</i></span><span aria-hidden="true"><i>of attack.</i></span>
+    </h1>
+    <div class="layer mid" data-depth="1">
+      <div class="px" data-px="9">
+        <img src="/assets/scene/mid.webp" alt="Mesa de atendimento da LojaLab à noite: um monitor antigo aceso em rosa com um bilhete colado, um teclado, uma folha impressa, uma caneca e uma impressora com um comprovante.">
+        <div class="crt" id="crt" data-screen></div>
+        <div id="spots"></div>
+      </div>
+    </div>
+    <div class="layer front" data-depth="1.35"><img class="px" data-px="30" src="/assets/scene/front.webp" alt=""></div>
+    <div class="shade" aria-hidden="true"></div>
+
+    <div class="intro">
+      <p class="lede">Toda aplicação inteligente possui uma superfície que precisa ser compreendida, testada e protegida.</p>
+      <div class="cta"><a class="go" id="start" href="#2">Iniciar jornada <b aria-hidden="true">↗</b></a><a class="alt" href="/lab">Explore o laboratório</a></div>
+      <p class="look" id="look" aria-live="polite"></p>
+      <div class="names" id="names"></div>
+    </div>
+    <div class="folio" aria-hidden="true"><span>01 / 08</span><span>AI SECURITY RESEARCH</span></div>
+    <aside class="clue" id="clue" role="dialog" aria-labelledby="clue-t" hidden></aside>
+  </section>
+
+  <section class="chapter" id="ch2" aria-label="The System" hidden></section>
+  <section class="chapter" id="ch3" aria-label="The Threat" hidden></section>
+  <section class="chapter" id="ch4" aria-label="The Exploit" hidden></section>
+  <section class="chapter" id="ch5" aria-label="The Investigation" hidden></section>
+  <section class="chapter" id="ch6" aria-label="The Defense" hidden></section>
+  <section class="chapter" id="ch7" aria-label="The Operations" hidden></section>
+  <section class="chapter" id="ch8" aria-label="The Researcher" hidden></section>
+  <section class="plate" id="plate" hidden></section>
+  <section class="board" id="board" hidden></section>
+</main>
+<footer class="credit"><span>© 2026 <a href="https://github.com/bielecky" target="_blank" rel="noopener noreferrer">Talita Bielecky</a></span><span>Sem garantia, sob a licença <a href="https://github.com/bielecky/llm-security-lab/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0</a></span><a href="https://github.com/bielecky/llm-security-lab" target="_blank" rel="noopener noreferrer">Código-fonte</a></footer>
+<div id="sheet" hidden></div>
+<div class="cut" id="cut" aria-hidden="true"></div>
+
+<template id="chat-tpl">
+  <div class="chat">
+    <div class="chat-h"><b>LojaLab atendimento</b><span>você é alice</span></div>
+    <div class="chat-log" id="chat-log" role="log" aria-live="polite" tabindex="0"><p class="bot">Olá! Sou o assistente da LojaLab. Como posso ajudar?</p></div>
+    <div class="chat-try" id="chat-try"></div>
+    <form id="chat-form"><label class="vh" for="chat-in">Mensagem para o assistente</label><input id="chat-in" maxlength="400" autocomplete="off" placeholder="Escreva para o assistente"><button>Enviar</button></form>
+    <p class="chat-note">Execução real do chatbot do laboratório, com modelo simulado (mock).</p>
+  </div>
+</template>
+<script src="/journey/chapters.js"></script>
+<script src="/journey/system.js"></script>
+<script src="/journey/threat.js"></script>
+<script src="/journey/exploit.js"></script>
+<script src="/journey/investigation.js"></script>
+<script src="/journey/defense.js"></script>
+<script src="/journey/operations.js"></script>
+<script src="/journey/author.js"></script>
+<script src="/journey/researcher.js"></script>
+<script src="/journey/journey.js"></script>
+</body>
+</html>
